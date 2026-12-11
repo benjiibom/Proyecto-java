@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.estacionamiento.controller.MainController"
+      spacing="12" prefWidth="820" prefHeight="500" style="-fx-font-size: 13px;">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="Sistema de Administración" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Registrar vehículo" defaultButton="true" onAction="#onAbrirRegistro"/>
+    </HBox>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="105"/>
+            <TableColumn fx:id="colPatente" text="Patente" prefWidth="105"/>
+            <TableColumn fx:id="colMarca" text="Marca" prefWidth="135"/>
+            <TableColumn fx:id="colModelo" text="Modelo" prefWidth="135"/>
+            <TableColumn fx:id="colHoras" text="Horas" prefWidth="70"/>
+            <TableColumn fx:id="colTarifa" text="Tarifa total" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="8">
+        <Button text="Editar" onAction="#onEditar"/>
+        <Button text="Eliminar" onAction="#onEliminar"/>
+    </HBox>
+
+    <!-- Área de mensajes -->
+    <Label fx:id="lblMensaje" maxWidth="Infinity" minHeight="34" wrapText="true"/>
+</VBox>

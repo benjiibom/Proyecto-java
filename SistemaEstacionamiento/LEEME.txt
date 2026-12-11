@@ -1,0 +1,19 @@
+SISTEMA DE ADMINISTRACIÓN DE ESTACIONAMIENTO
+============================================
+
+Ejecución: clase cl.duoc.estacionamiento.Launcher (o mvn javafx:run).
+
+ESTRUCTURA
+----------
+cl.duoc.estacionamiento
+  Launcher, App                   Inicio de la aplicación.
+  model/                          Vehiculo, Automovil, Motocicleta, CalculableTarifa.
+  dao/                            VehiculoDAO, VehiculoDAOImpl y PersistenciaException.
+  conexion/ConexionBD             Datos de conexión MySQL.
+  controller/MainController       Controlador de la ventana principal (Sistema de Administración).
+  controller/RegistroController   Controlador de la ventana emergente de registro/edición.
+resources/cl/duoc/estacionamiento/view
+  main-view.fxml                  Ventana principal (Sistema de Administración).
+  registro-view.fxml              Ventana para ingresar datos y registrar en la base de datos.
+pom.xml                           Configuración Maven con JavaFX y conector JDBC MySQL.
+scripts/                          estacionamiento_mysql.sql: script de base de datos MySQL.
